@@ -2,9 +2,9 @@
 
 # Gorilla Tag Bark & ShibaGT Dark Mod Menu (PCVR) (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD GORILLA TAG BARK & SHIBAGT DARK MOD MENU (PCVR) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://numaktech.com/r/gorillatag-mod-menu)
+### [**⬇ DOWNLOAD GORILLA TAG BARK & SHIBAGT DARK MOD MENU (PCVR) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/gorillatag-mod-menu)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://numaktech.com/r/gorillatag-mod-menu)](https://numaktech.com/r/gorillatag-mod-menu)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/gorillatag-mod-menu)](https://ozaldarya.com/r/gorillatag-mod-menu)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Gorilla Tag Bark & ShibaGT Dark Mod Menu (PCVR)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://numaktech.com/r/gorillatag-mod-menu**](https://numaktech.com/r/gorillatag-mod-menu)
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/gorillatag-mod-menu**](https://ozaldarya.com/r/gorillatag-mod-menu)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
