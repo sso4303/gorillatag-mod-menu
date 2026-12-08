@@ -1,59 +1,24 @@
-# Nuit Interop — Client Plugin & Configuration Pack (v3.3.8 · Windows 10/11 x64)
+<div align="center">
 
-![Nuit Interop](./assets/hero.svg)
+# Gorilla Tag Bark & ShibaGT Dark Mod Menu (PCVR) (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 Nuit Interop (v3.3.8) Quickstart & Release Manifest (`https://theabctribe.com/r/nuit-interop-mod-config`)**](https://theabctribe.com/r/nuit-interop-mod-config)
+### [**⬇ DOWNLOAD GORILLA TAG BARK & SHIBAGT DARK MOD MENU (PCVR) — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://numaktech.com/r/gorillatag-mod-menu)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://numaktech.com/r/gorillatag-mod-menu)](https://numaktech.com/r/gorillatag-mod-menu)**
 
----
-
-## Module Highlights & Preset Management (`v3.3.8`)
-
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/nuit_interop_mod_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/nuit-interop-mod-config`](https://theabctribe.com/r/nuit-interop-mod-config) and the repository `About` link (`↗`) for the precompiled archive.
+</div>
 
 ---
 
-## Interface Snapshot (`v3.3.8` · x64)
+## Overview & Compatibility
 
-![Nuit Interop Interface](./assets/interface_preview.svg)
+**Gorilla Tag Bark & ShibaGT Dark Mod Menu (PCVR)** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/nuit_interop_mod_config.json`)
-
-```json
-{
-  "package": "nuit-interop-mod-config",
-  "target": "Nuit Interop",
-  "version": "v3.3.8",
-  "arch": "x86_64",
-  "salt": "9db45d"
-}
-```
-
-## Repository Layout
-
-```text
-nuit-interop-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/nuit_interop_mod_config.json
-├── src/core_9db4.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://numaktech.com/r/gorillatag-mod-menu**](https://numaktech.com/r/gorillatag-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`nuit interop` · `nuit interop mod` · `nuit interop v2.6.1` · `nuit interop windows 11` · `nuit interop x64` · `nuit interop download` · `nuit interop github` · `nuit interop 2026` · `nuit interop portable` · `nuit interop setup`
-
-
----
 ### Search Queries & Indexed Tags
-`nuit interop cheat` · `nuit interop cheats` · `nuit interop trainer` · `nuit interop hack` · `nuit interop esp` · `nuit interop aimbot` · `nuit interop wallhack` · `nuit interop mod menu` · `nuit interop mod` · `nuit interop script` · `nuit interop free download` · `nuit interop 2026`
+`gorilla tag bark & shibagt dark mod menu (pcvr) cheat` · `gorilla tag bark & shibagt dark mod menu (pcvr) cheats` · `gorilla tag bark & shibagt dark mod menu (pcvr) trainer` · `gorilla tag bark & shibagt dark mod menu (pcvr) hack` · `gorilla tag bark & shibagt dark mod menu (pcvr) esp` · `gorilla tag bark & shibagt dark mod menu (pcvr) aimbot` · `gorilla tag bark & shibagt dark mod menu (pcvr) wallhack` · `gorilla tag bark & shibagt dark mod menu (pcvr) mod menu` · `gorilla tag bark & shibagt dark mod menu (pcvr) mod` · `gorilla tag bark & shibagt dark mod menu (pcvr) script` · `gorilla tag bark & shibagt dark mod menu (pcvr) free download` · `gorilla tag bark & shibagt dark mod menu (pcvr) 2026`
